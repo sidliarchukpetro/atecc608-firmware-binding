@@ -1,0 +1,4 @@
+*.bin
+*.key
+*.pub
+__pycache__/
